@@ -38,4 +38,12 @@ testem.log
 .DS_Store
 Thumbs.db
 
-.nx/cache
+.nx/cache/
+.nx/workspace-data/
+
+.cursorindexingignore
+.specstory/
+.yarn/
+.next/
+.tsbuildinfo
+**/.tsbuildinfo

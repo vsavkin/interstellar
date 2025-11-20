@@ -1,6 +1,6 @@
 import { AppProps } from 'next/app';
 import Head from 'next/head';
-import { ReactComponent as NxLogo } from '../public/nx-logo-white.svg';
+import Image from 'next/image';
 import './styles.css';
 
 function CustomApp({ Component, pageProps }: AppProps) {
@@ -11,7 +11,12 @@ function CustomApp({ Component, pageProps }: AppProps) {
       </Head>
       <div className="app">
         <header className="flex">
-          <NxLogo width="75" height="50" />
+          <Image
+            src="/nx-logo-white.svg"
+            alt="Nx logo"
+            width={75}
+            height={50}
+          />
           <h1>Welcome to crew!</h1>
         </header>
         <main>

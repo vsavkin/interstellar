@@ -4,19 +4,11 @@
   "sourceRoot": "apps/navigation",
   "projectType": "application",
   "targets": {
-    "build": {
-      "executor": "@nx/next:build"
-    },
-    "serve-static": {
-      "executor": "@nx/web:file-server",
+    "start": {
       "options": {
-        "port": 4203
+        "port": 3003
       }
-    },
-    "serve": {},
-    "export": {},
-    "test": {},
-    "lint": {}
+    }
   },
   "tags": []
 }

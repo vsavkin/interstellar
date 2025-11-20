@@ -4,19 +4,11 @@
   "sourceRoot": "apps/flight-simulator",
   "projectType": "application",
   "targets": {
-    "build": {
-      "executor": "@nx/next:build"
-    },
-    "serve-static": {
-      "executor": "@nx/web:file-server",
+    "start": {
       "options": {
-        "port": 4202
+        "port": 3002
       }
-    },
-    "serve": {},
-    "export": {},
-    "test": {},
-    "lint": {}
+    }
   },
   "tags": []
 }

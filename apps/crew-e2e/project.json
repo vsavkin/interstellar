@@ -1,7 +1,8 @@
 {
   "name": "crew-e2e",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "targets": {
-    "lint": {}
-  }
+  "sourceRoot": "apps/crew-e2e",
+  "projectType": "application",
+  "targets": {},
+  "tags": ["e2e"]
 }

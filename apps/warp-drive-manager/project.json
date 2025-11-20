@@ -4,19 +4,11 @@
   "sourceRoot": "apps/warp-drive-manager",
   "projectType": "application",
   "targets": {
-    "build": {
-      "executor": "@nx/next:build"
-    },
-    "serve-static": {
-      "executor": "@nx/web:file-server",
+    "start": {
       "options": {
-        "port": 4205
+        "port": 3005
       }
-    },
-    "serve": {},
-    "export": {},
-    "test": {},
-    "lint": {}
+    }
   },
   "tags": []
 }

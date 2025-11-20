@@ -1,7 +1,8 @@
 {
   "name": "flight-simulator-e2e",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "targets": {
-    "lint": {}
-  }
+  "sourceRoot": "apps/flight-simulator-e2e",
+  "projectType": "application",
+  "targets": {},
+  "tags": ["e2e"]
 }

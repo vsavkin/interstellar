@@ -4,19 +4,11 @@
   "sourceRoot": "apps/ticket-booking",
   "projectType": "application",
   "targets": {
-    "build": {
-      "executor": "@nx/next:build"
-    },
-    "serve-static": {
-      "executor": "@nx/web:file-server",
+    "start": {
       "options": {
-        "port": 4204
+        "port": 3004
       }
-    },
-    "serve": {},
-    "export": {},
-    "test": {},
-    "lint": {}
+    }
   },
   "tags": []
 }
