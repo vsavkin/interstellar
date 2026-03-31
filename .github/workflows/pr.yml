@@ -40,7 +40,7 @@ jobs:
             eslint-${{ runner.os }}-${{ hashFiles('yarn.lock', '.eslintrc*', 'eslint.config.*', 'nx.json') }}-
             eslint-${{ runner.os }}-
       - name: Run lint
-        run: 'yarn eslint . --cache --cache-strategy content --cache-location ~/.eslint/ --concurrency=2'
+        run: 'yarn eslint . --cache --cache-strategy content --cache-location ~/.eslint/ --concurrency 2'
 
       - name: Count affected projects with test target
         id: count-test
